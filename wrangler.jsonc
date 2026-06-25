@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "niche14",
+  "compatibility_date": "2026-06-25",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "quiz_site_200_random50_ads"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
